@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLNKO</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #F2E6D4; /* Beige pastel */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    header {
+      font-size: 40px;
+      font-weight: bold;
+      color: #3C6E47; /* Verde oscuro */
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .cuadro {
+      background-color: #1B2E1F; /* Verde casi negro */
+      width: 100%;
+      max-width: 360px;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.2s ease-out forwards;
+    }
+
+    .texto-cuadro {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .boton-instagram {
+      margin-top: 20px;
+      padding: 14px 24px;
+      background-color: #3C6E47; /* Verde oscuro */
+      color: #ffffff;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+      transition: background-color 0.3s ease;
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInButton 1.5s ease-out 0.8s forwards;
+    }
+
+    .boton-instagram:hover {
+      background-color: #2f5537;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInButton {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>VLNKO</header>
+
+  <div class="cuadro">
+    <div class="texto-cuadro">
+      <strong>¡Síguenos en Instagram!</strong><br>
+      Sé el primero en enterarte del lanzamiento de nuestra tienda online.<br><br>
+      Los seguidores que nos acompañen antes de abrir la cuenta oficial<br>
+      recibirán un <strong>descuento exclusivo</strong> como agradecimiento.
+    </div>
+    <a class="boton-instagram" href="https://www.instagram.com/_vlnko_?igsh=NXQ1OWthaHhneHZ5" target="_blank">
+      Ir a Instagram
+    </a>
+  </div>
+</body>
+</html>
